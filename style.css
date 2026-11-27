@@ -296,6 +296,7 @@ body[data-page="publications"] .entry-title { font-size: .89rem; line-height: 1.
 .entry-meta .dot { color: var(--line); margin: 0 .1rem; }
 .authors { color: var(--muted); font-size: .84rem; }
 .authors .me { font-weight: 600; color: var(--text); }
+.authors u { text-decoration-thickness: 1px; text-underline-offset: 2px; }
 .where { font-size: .82rem; color: var(--muted); }
 
 .badge {
